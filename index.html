@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>BotAtlas · Explorador de bots</title>
+    <meta
+      name="description"
+      content="Explora miles de bots de Telegram y Messenger con datos de StoreBot. Busca por categoria, guarda favoritos y abre cada bot en un toque."
+    />
+    <meta name="theme-color" content="#08090f" />
+    <meta property="og:title" content="BotAtlas · Explorador de bots" />
+    <meta
+      property="og:description"
+      content="Un atlas para descubrir bots: busqueda, categorias, favoritos y enlaces directos."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/botatlas/favicon.svg" />
+    <link rel="manifest" href="/botatlas/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/botatlas/icon-192.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("botatlas:theme");
+          var dark = saved ? saved === "dark" : true;
+          document.documentElement.classList.toggle("dark", dark);
+        } catch (error) {
+          document.documentElement.classList.add("dark");
+        }
+      })();
+    </script>
+    <script type="module" crossorigin src="/botatlas/assets/index-DKyf8EbE.js"></script>
+    <link rel="stylesheet" crossorigin href="/botatlas/assets/index-DEhD6szl.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
